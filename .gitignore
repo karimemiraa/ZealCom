@@ -1,0 +1,6 @@
+.env
+volumes/
+backups/
+client-dist/
+server-bin/
+*.log
